@@ -1,0 +1,17 @@
+DA
+DA
+NU
+DA
+NU
+
+Language: {'0', '1'}
+
+For '00' word :
+S --(lambda)--> qA -> qA --(0)--> qA1 -> qA1 --(0)--> qA2
+
+For '11' word :
+S --(lambda)--> qB -> qB --(1)--> qB1 -> qB1 --(1)--> qB2
+
+For '01011' word :
+S --(lambda)--> qB -> qB --(0)--> qB -> qB --(1)--> qB -> qB --(0)--> qB -> qB --(1)--> qB1 -> qB1 --(1)--> qB2
+

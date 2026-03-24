@@ -1,0 +1,17 @@
+DA
+DA
+NU
+DA
+NU
+
+Language: {'a', 'b'}
+
+For 'b' word :
+q0 --(b)--> q2
+
+For 'aab' word :
+q0 --(a)--> q1 -> q1 --(a)--> q0 -> q0 --(b)--> q2
+
+For 'aba' word :
+q0 --(a)--> q1 -> q1 --(b)--> q3 -> q3 --(a)--> q2
+

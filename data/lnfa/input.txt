@@ -1,0 +1,24 @@
+7
+S qA qA1 qA2 qB qB1 qB2
+12
+S qA lambda
+S qB lambda
+qA qA 0
+qA qA 1
+qA qA1 0
+qA1 qA2 0
+qA2 qA2 0
+qA2 qA2 1
+qB qB 0
+qB qB 1
+qB qB1 1
+qB1 qB2 1
+S
+2
+qA2 qB2
+5
+00
+11
+1010
+01011
+010
